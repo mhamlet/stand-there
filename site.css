@@ -137,6 +137,10 @@ details p { padding: 0 40px 26px 0; color: #444; max-width: 38em; }
 details::details-content { height: 0; overflow: clip; transition: height .4s cubic-bezier(.2, .8, .2, 1), content-visibility .4s allow-discrete; }
 details[open]::details-content { height: auto; }
 :root { interpolate-size: allow-keywords; }
+.tips { background: #f3c22f; color: #2a2002; }
+.tips .ask p, .tips details p { color: #4a3a08; }
+.tips details { border-color: #2a200240; }
+.tips summary::before, .tips summary::after { background: #2a2002; }
 
 .end { background: #cbc4dd; color: #1f1a33; overflow: clip; }
 .end .ask { display: flex; justify-content: space-between; align-items: end; gap: 30px; padding-top: clamp(80px, 12vh, 140px); position: relative; z-index: 1; }
