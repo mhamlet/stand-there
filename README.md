@@ -7,4 +7,7 @@ The website of the Stand There app: https://standthere.app/. GitHub Pages serves
 - `img/`: photos from Unsplash (free licence), the same ones as in the App Store pictures. The looks are made with the app's own formulas. `share.jpg` is the picture for shared links.
 - `fonts/`: Inter Tight (SIL Open Font License).
 
+- `robots.txt`, `sitemap.xml`, `llms.txt`: for search engines and AI assistants. When a page is added or changed, update its date in `sitemap.xml`; when prices or features change, update `llms.txt` and the JSON-LD block in `index.html`. The 32-character `.txt` file is the key that lets us tell Bing about new pages (IndexNow), so keep it.
+- `img/*-small.webp`: the tour photos for phones.
+
 To see it locally: `python3 -m http.server`, then open http://localhost:8000.

@@ -1,0 +1,6 @@
+# Everyone may read this site, including search engines and AI assistants
+# (Googlebot, Bingbot, OAI-SearchBot, ChatGPT-User, GPTBot, Claude-SearchBot, Claude-User, ClaudeBot).
+User-agent: *
+Allow: /
+
+Sitemap: https://standthere.app/sitemap.xml

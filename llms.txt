@@ -1,0 +1,17 @@
+# Stand There
+
+> Stand There is an AI photo coach and camera app for iPhone. It scans the scene in front of you, shows up to three photos worth taking, guides you until the phone is lined up, and shows pose outlines for one person or two.
+
+- Name in the App Store: Stand There: AI Photo Coach
+- Works on: iPhones with iOS 18 or later
+- Poses: 10 outlines, for one person or two
+- Camera: photos, Live Photos, video, burst, timer and grid
+- Privacy: scans run on the iPhone and work offline. No account. Photos are never uploaded.
+- Price: the camera and the first guided photo are free. Stand There Plus costs $29.99 a year, $5.99 a month or $2.99 a week (US prices), with 3 days free for new subscribers.
+- Contact: info@standthere.app
+
+## Pages
+
+- [Home, photo tips and support](https://standthere.app/): how the app works, short answers about photos and poses, prices, help
+- [Privacy policy](https://standthere.app/privacy/): what the app does with photos and data
+- [App Store](https://apps.apple.com/app/id6854200227): download
