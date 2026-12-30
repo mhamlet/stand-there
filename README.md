@@ -1,2 +1,3 @@
-# stand-there
-Privacy policy and support for the Stand There app
+# Stand There
+
+Support and privacy pages for the Stand There app: https://standthere.app/
