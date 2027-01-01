@@ -13,5 +13,6 @@
 ## Pages
 
 - [Home, photo tips and support](https://standthere.app/): how the app works, short answers about photos and poses, prices, help
+- [Couple poses for photos](https://standthere.app/couple-poses/): how the app shows couple poses as outlines in the camera, with steps for each pose
 - [Privacy policy](https://standthere.app/privacy/): what the app does with photos and data
 - [App Store](https://apps.apple.com/app/id6854200227): download
